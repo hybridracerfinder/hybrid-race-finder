@@ -10,19 +10,19 @@
     },
     "count": 199,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-11-28",
+    "updated_at": "2026-11-29",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-11-28",
-        "races": 85
+        "checked_on": "2026-11-29",
+        "races": 83
       },
       "athx": {
         "checked_on": "2026-11-26",
         "races": 34
       },
       "deka": {
-        "checked_on": "2026-11-28",
+        "checked_on": "2026-11-29",
         "races": 21
       }
     }
@@ -93,55 +93,6 @@
       "lng": 5.1214,
       "cc": "NL",
       "venue": "Jaarbeurs Utrecht, Jaarbeursplein 6, 3521 AL Utrecht"
-    },
-    {
-      "id": "hyrox-gujarat",
-      "name": "INDUSIND BANK HYROX GUJARAT",
-      "city": {
-        "fr": "Gujarat",
-        "en": "Gujarat",
-        "de": "Gujarat"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": "2026-11-26",
-      "end": "2026-11-28",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-gujarat/",
-      "lat": 23.0225,
-      "lng": 72.5714,
-      "geo_note": {
-        "fr": "Position approximative (État du Gujarat)",
-        "en": "Approximate location (Gujarat state)",
-        "de": "Ungefähre Position (Bundesstaat Gujarat)"
-      },
-      "cc": "IN",
-      "venue": "Helipad Exhibition Center, Gandhinagar, Gujarat"
-    },
-    {
-      "id": "hyrox-dubai",
-      "name": "HYROX Dubai",
-      "city": {
-        "fr": "Dubaï",
-        "en": "Dubai",
-        "de": "Dubai"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": "2026-11-27",
-      "end": "2026-11-28",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-dubai/",
-      "lat": 25.2048,
-      "lng": 55.2708,
-      "cc": "AE",
-      "venue": "Dubai Exhibition Centre (DEC), Boulevard 2020 Madinat Al Mataar, Dubai, United Arab Emirates"
     },
     {
       "id": "hyrox-youngstars-utrecht",
@@ -4860,6 +4811,64 @@
       "url": "https://www.spartan.com/en/deka",
       "lat": 28.4636,
       "lng": -16.2518,
+      "expected_month": "2027-11"
+    },
+    {
+      "id": "expected-hyrox-in-gujarat",
+      "name": "HYROX Gujarat",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Gujarat",
+        "en": "Gujarat",
+        "de": "Gujarat"
+      },
+      "cc": "IN",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        11
+      ],
+      "last_edition": {
+        "start": "2026-11-26",
+        "end": "2026-11-28",
+        "venue": "Helipad Exhibition Center, Gandhinagar, Gujarat"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 23.0225,
+      "lng": 72.5714,
+      "expected_month": "2027-11"
+    },
+    {
+      "id": "expected-hyrox-ae-dubai",
+      "name": "HYROX Dubaï",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Dubaï",
+        "en": "Dubai",
+        "de": "Dubai"
+      },
+      "cc": "AE",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        11
+      ],
+      "last_edition": {
+        "start": "2026-11-27",
+        "end": "2026-11-28",
+        "venue": "Dubai Exhibition Centre (DEC), Boulevard 2020 Madinat Al Mataar, Dubai, United Arab Emirates"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 25.2048,
+      "lng": 55.2708,
       "expected_month": "2027-11"
     }
   ]
