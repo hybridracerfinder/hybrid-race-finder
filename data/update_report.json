@@ -1,9 +1,9 @@
 {
- "date": "2026-11-29",
+ "date": "2026-11-30",
  "brands": {
   "hyrox": {
    "ok": true,
-   "found": 83,
+   "found": 79,
    "added": [],
    "updated": [],
    "removed": [],
@@ -15,19 +15,25 @@
   },
   "deka": {
    "ok": true,
-   "found": 21,
+   "found": 20,
    "added": [],
-   "updated": [],
+   "updated": [
+    "DEKA Liverpool Trifecta Weekend - EMEA Championship"
+   ],
    "removed": [],
    "skipped": []
   }
  },
  "errors": [
-  "ATHX: only 0 races found instead of about 34 (the site layout has probably changed); data left unchanged"
+  "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
  ],
  "warnings": [],
  "reconcile": [
-  "finished, now 'not announced': INDUSIND BANK HYROX GUJARAT",
-  "finished, now 'not announced': HYROX Dubai"
+  "finished, now 'not announced': AIA HYROX Singapore",
+  "finished, now 'not announced': Virgin Active HYROX Johannesburg",
+  "finished, removed: ATHX Finals 2026",
+  "finished, removed: HYROX Youngstars Utrecht",
+  "finished, removed: AIA HYROX Youngstars Singapore",
+  "finished, now 'not announced': London West DEKA Trifecta Weekend Farnborough"
  ]
 }

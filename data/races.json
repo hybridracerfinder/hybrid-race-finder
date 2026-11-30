@@ -8,70 +8,26 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 199,
+    "count": 196,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-11-29",
+    "updated_at": "2026-11-30",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-11-29",
-        "races": 83
+        "checked_on": "2026-11-30",
+        "races": 79
       },
       "athx": {
         "checked_on": "2026-11-26",
         "races": 34
       },
       "deka": {
-        "checked_on": "2026-11-29",
-        "races": 21
+        "checked_on": "2026-11-30",
+        "races": 20
       }
     }
   },
   "races": [
-    {
-      "id": "aia-hyrox-singapore",
-      "name": "AIA HYROX Singapore",
-      "city": {
-        "fr": "Singapour",
-        "en": "Singapore",
-        "de": "Singapur"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/aia-hyrox-singapore/",
-      "lat": 1.3521,
-      "lng": 103.8198,
-      "cc": "SG",
-      "venue": "Singapore EXPO - 1 Expo Dr, Singapore 486150"
-    },
-    {
-      "id": "virgin-active-hyrox-johannesburg-26-27",
-      "name": "Virgin Active HYROX Johannesburg",
-      "city": {
-        "fr": "Johannesburg",
-        "en": "Johannesburg",
-        "de": "Johannesburg"
-      },
-      "brand": "hyrox",
-      "continent": "africa",
-      "type": "adults",
-      "start": "2026-11-26",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/virgin-active-hyrox-johannesburg-26-27/",
-      "lat": -26.2041,
-      "lng": 28.0473,
-      "cc": "ZA",
-      "venue": "Johannesburg Expo Centre, Nasrec Road, Corner Rand Show Road, Johannesburg, 2091, South Africa"
-    },
     {
       "id": "hyrox-utrecht",
       "name": "Decathlon HYROX Utrecht",
@@ -93,50 +49,6 @@
       "lng": 5.1214,
       "cc": "NL",
       "venue": "Jaarbeurs Utrecht, Jaarbeursplein 6, 3521 AL Utrecht"
-    },
-    {
-      "id": "hyrox-youngstars-utrecht",
-      "name": "HYROX Youngstars Utrecht",
-      "city": {
-        "fr": "Utrecht",
-        "en": "Utrecht",
-        "de": "Utrecht"
-      },
-      "brand": "hyrox",
-      "continent": "europe",
-      "type": "youngstars",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-youngstars-utrecht/",
-      "lat": 52.0907,
-      "lng": 5.1214,
-      "cc": "NL",
-      "venue": "Jaarbeurs Utrecht, Jaarbeursplein 6, 3521 AL Utrecht"
-    },
-    {
-      "id": "hyrox-youngstars-singapore",
-      "name": "AIA HYROX Youngstars Singapore",
-      "city": {
-        "fr": "Singapour",
-        "en": "Singapore",
-        "de": "Singapur"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "youngstars",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-youngstars-singapore/",
-      "lat": 1.3521,
-      "lng": 103.8198,
-      "cc": "SG",
-      "venue": "Singapore EXPO - 1 Expo Dr, Singapore 486150"
     },
     {
       "id": "hyrox-london-excel",
@@ -1736,31 +1648,6 @@
       "venue": "VENUE INFORMATION COMING SOON"
     },
     {
-      "id": "athx-01kk1b7p4a1pzebw5dd7q2z7wn",
-      "name": "ATHX Finals 2026",
-      "city": {
-        "fr": "Lisbonne",
-        "en": "Lisbon",
-        "de": "Lissabon"
-      },
-      "brand": "athx",
-      "continent": "europe",
-      "type": "adults",
-      "start": "2026-11-27",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "find_out_more",
-      "url": "https://athxgames.com/events/01kk1b7p4a1pzebw5dd7q2z7wn",
-      "venue": "Lisbon Exhibition and Congress Centre",
-      "lat": 38.7223,
-      "lng": -9.1393,
-      "tags": [
-        "finale"
-      ],
-      "cc": "PT"
-    },
-    {
       "id": "athx-01krwxxbqkjzzbhpdj52356qkc",
       "name": "ATHX London 2027",
       "city": {
@@ -2543,29 +2430,8 @@
       "cc": "US"
     },
     {
-      "id": "deka-london-west-2026",
-      "name": "London West DEKA Trifecta Weekend Farnborough",
-      "city": {
-        "fr": "Farnborough",
-        "en": "Farnborough",
-        "de": "Farnborough"
-      },
-      "brand": "deka",
-      "continent": "europe",
-      "type": "adults",
-      "start": "2026-11-28",
-      "end": "2026-11-29",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "find_out_more",
-      "url": "https://uk.spartan.com/en/race/detail/10454/overview",
-      "lat": 51.2869,
-      "lng": -0.7526,
-      "cc": "GB"
-    },
-    {
       "id": "deka-emea-2027",
-      "name": "DEKA EMEA Championship Liverpool Waterfront",
+      "name": "DEKA Liverpool Trifecta Weekend - EMEA Championship",
       "city": {
         "fr": "Liverpool",
         "en": "Liverpool",
@@ -4869,6 +4735,93 @@
       "url": "https://hyrox.com/find-my-race/",
       "lat": 25.2048,
       "lng": 55.2708,
+      "expected_month": "2027-11"
+    },
+    {
+      "id": "expected-hyrox-sg-singapore",
+      "name": "HYROX Singapour",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Singapour",
+        "en": "Singapore",
+        "de": "Singapur"
+      },
+      "cc": "SG",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        11
+      ],
+      "last_edition": {
+        "start": "2026-11-26",
+        "end": "2026-11-29",
+        "venue": "Singapore EXPO - 1 Expo Dr, Singapore 486150"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "expected_month": "2027-11"
+    },
+    {
+      "id": "expected-hyrox-za-johannesburg",
+      "name": "HYROX Johannesburg",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Johannesburg",
+        "en": "Johannesburg",
+        "de": "Johannesburg"
+      },
+      "cc": "ZA",
+      "continent": "africa",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        11
+      ],
+      "last_edition": {
+        "start": "2026-11-26",
+        "end": "2026-11-29",
+        "venue": "Johannesburg Expo Centre, Nasrec Road, Corner Rand Show Road, Johannesburg, 2091, South Africa"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": -26.2041,
+      "lng": 28.0473,
+      "expected_month": "2027-11"
+    },
+    {
+      "id": "expected-deka-gb-farnborough",
+      "name": "DEKA Farnborough",
+      "brand": "deka",
+      "city": {
+        "fr": "Farnborough",
+        "en": "Farnborough",
+        "de": "Farnborough"
+      },
+      "cc": "GB",
+      "continent": "europe",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        11
+      ],
+      "last_edition": {
+        "start": "2026-11-28",
+        "end": "2026-11-29",
+        "venue": null
+      },
+      "url": "https://www.spartan.com/en/deka",
+      "lat": 51.2869,
+      "lng": -0.7526,
       "expected_month": "2027-11"
     }
   ]
