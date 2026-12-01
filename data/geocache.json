@@ -92,5 +92,16 @@
   "lat": 28.4672,
   "lng": -16.2508,
   "continent": "europe"
+ },
+ "Sevilla Sevilla|ES": {
+  "city": {
+   "fr": "Séville",
+   "en": "Seville",
+   "de": "Sevilla"
+  },
+  "cc": "ES",
+  "lat": 37.3886,
+  "lng": -5.9953,
+  "continent": "europe"
  }
 }

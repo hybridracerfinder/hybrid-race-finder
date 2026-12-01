@@ -1,11 +1,14 @@
 {
- "date": "2026-11-30",
+ "date": "2026-12-01",
  "brands": {
   "hyrox": {
    "ok": true,
-   "found": 79,
+   "found": 78,
    "added": [],
-   "updated": [],
+   "updated": [
+    "BYD HYROX Incheon",
+    "The Feed HYROX Portland"
+   ],
    "removed": [],
    "skipped": []
   },
@@ -15,11 +18,11 @@
   },
   "deka": {
    "ok": true,
-   "found": 20,
-   "added": [],
-   "updated": [
-    "DEKA Liverpool Trifecta Weekend - EMEA Championship"
+   "found": 21,
+   "added": [
+    "DEKA SEVILLA 2027 Sevilla"
    ],
+   "updated": [],
    "removed": [],
    "skipped": []
   }
@@ -29,11 +32,6 @@
  ],
  "warnings": [],
  "reconcile": [
-  "finished, now 'not announced': AIA HYROX Singapore",
-  "finished, now 'not announced': Virgin Active HYROX Johannesburg",
-  "finished, removed: ATHX Finals 2026",
-  "finished, removed: HYROX Youngstars Utrecht",
-  "finished, removed: AIA HYROX Youngstars Singapore",
-  "finished, now 'not announced': London West DEKA Trifecta Weekend Farnborough"
+  "finished, now 'not announced': Decathlon HYROX Utrecht"
  ]
 }
