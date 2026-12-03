@@ -1,37 +1,34 @@
 {
- "date": "2026-12-01",
+ "date": "2026-12-03",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 78,
    "added": [],
    "updated": [
-    "BYD HYROX Incheon",
-    "The Feed HYROX Portland"
+    "HYROX Youngstars London ExCeL"
    ],
    "removed": [],
    "skipped": []
   },
   "athx": {
-   "ok": false,
-   "found": 0
+   "ok": true,
+   "found": 33,
+   "added": [],
+   "updated": [],
+   "removed": [],
+   "skipped": []
   },
   "deka": {
    "ok": true,
    "found": 21,
-   "added": [
-    "DEKA SEVILLA 2027 Sevilla"
-   ],
+   "added": [],
    "updated": [],
    "removed": [],
    "skipped": []
   }
  },
- "errors": [
-  "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
- ],
+ "errors": [],
  "warnings": [],
- "reconcile": [
-  "finished, now 'not announced': Decathlon HYROX Utrecht"
- ]
+ "reconcile": []
 }
