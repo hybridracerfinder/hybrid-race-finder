@@ -1,23 +1,17 @@
 {
- "date": "2026-12-03",
+ "date": "2026-12-04",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 78,
    "added": [],
-   "updated": [
-    "HYROX Youngstars London ExCeL"
-   ],
+   "updated": [],
    "removed": [],
    "skipped": []
   },
   "athx": {
-   "ok": true,
-   "found": 33,
-   "added": [],
-   "updated": [],
-   "removed": [],
-   "skipped": []
+   "ok": false,
+   "found": 0
   },
   "deka": {
    "ok": true,
@@ -28,7 +22,9 @@
    "skipped": []
   }
  },
- "errors": [],
+ "errors": [
+  "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
+ ],
  "warnings": [],
  "reconcile": []
 }
