@@ -1,13 +1,11 @@
 {
- "date": "2026-12-05",
+ "date": "2026-12-06",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 78,
    "added": [],
-   "updated": [
-    "Muscleblaze Hyrox Noida"
-   ],
+   "updated": [],
    "removed": [],
    "skipped": []
   },

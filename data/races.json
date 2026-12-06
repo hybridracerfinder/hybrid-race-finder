@@ -10,11 +10,11 @@
     },
     "count": 197,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-05",
+    "updated_at": "2026-12-06",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-05",
+        "checked_on": "2026-12-06",
         "races": 78
       },
       "athx": {
@@ -22,7 +22,7 @@
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-05",
+        "checked_on": "2026-12-06",
         "races": 21
       }
     }
