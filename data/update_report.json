@@ -1,5 +1,5 @@
 {
- "date": "2026-12-07",
+ "date": "2026-12-08",
  "brands": {
   "hyrox": {
    "ok": true,
@@ -26,12 +26,5 @@
   "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
  ],
  "warnings": [],
- "reconcile": [
-  "finished, now 'not announced': Amazon HYROX London",
-  "finished, now 'not announced': Centr HYROX Anaheim",
-  "finished, now 'not announced': HYROX Milan",
-  "finished, removed: HYROX Youngstars London ExCeL",
-  "finished, removed: HYROX Youngstars Anaheim",
-  "finished, now 'not announced': 24/7 FITNESS HYROX Sanya"
- ]
+ "reconcile": []
 }
