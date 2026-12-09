@@ -8,13 +8,13 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 195,
+    "count": 196,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-08",
+    "updated_at": "2026-12-09",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-08",
+        "checked_on": "2026-12-09",
         "races": 72
       },
       "athx": {
@@ -22,8 +22,8 @@
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-08",
-        "races": 21
+        "checked_on": "2026-12-09",
+        "races": 22
       }
     }
   },
@@ -2726,7 +2726,7 @@
       "end": "2027-05-02",
       "date_confirmed": true,
       "status": "announced",
-      "listing_cta": "find_out_more",
+      "listing_cta": "buy_tickets",
       "url": "https://hyrox.com/event/hyrox-london-olympia-2/",
       "lat": 51.4963,
       "lng": -0.2106,
@@ -2816,6 +2816,27 @@
       "url": "https://es.spartan.com/en/races/deka-sevilla",
       "lat": 37.3886,
       "lng": -5.9953
+    },
+    {
+      "id": "deka-overview",
+      "name": "DEKA FIT Road Show - Manheim",
+      "brand": "deka",
+      "city": {
+        "fr": "Town of Manheim",
+        "en": "Town of Manheim",
+        "de": "Town of Manheim"
+      },
+      "cc": "US",
+      "continent": "north-america",
+      "type": "adults",
+      "start": "2027-03-20",
+      "end": "2027-03-20",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://www.spartan.com/en/race/detail/11970/overview",
+      "lat": 43.0701,
+      "lng": -74.7955
     },
     {
       "id": "expected-st-gallen",

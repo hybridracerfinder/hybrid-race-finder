@@ -1,11 +1,13 @@
 {
- "date": "2026-12-08",
+ "date": "2026-12-09",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 72,
    "added": [],
-   "updated": [],
+   "updated": [
+    "Original Source HYROX London Olympia"
+   ],
    "removed": [],
    "skipped": []
   },
@@ -15,8 +17,10 @@
   },
   "deka": {
    "ok": true,
-   "found": 21,
-   "added": [],
+   "found": 22,
+   "added": [
+    "DEKA FIT Road Show - Manheim"
+   ],
    "updated": [],
    "removed": [],
    "skipped": []

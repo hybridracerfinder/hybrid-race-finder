@@ -103,5 +103,16 @@
   "lat": 37.3886,
   "lng": -5.9953,
   "continent": "europe"
+ },
+ "Manheim|US": {
+  "city": {
+   "fr": "Town of Manheim",
+   "en": "Town of Manheim",
+   "de": "Town of Manheim"
+  },
+  "cc": "US",
+  "lat": 43.0701,
+  "lng": -74.7955,
+  "continent": "north-america"
  }
 }
