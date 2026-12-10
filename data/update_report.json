@@ -1,12 +1,14 @@
 {
- "date": "2026-12-09",
+ "date": "2026-12-10",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 72,
    "added": [],
    "updated": [
-    "Original Source HYROX London Olympia"
+    "Muscleblaze Hyrox Noida",
+    "HYROX Buenos Aires",
+    "HYROX Minneapolis"
    ],
    "removed": [],
    "skipped": []
@@ -19,10 +21,12 @@
    "ok": true,
    "found": 22,
    "added": [
-    "DEKA FIT Road Show - Manheim"
+    "DEKA TENERIFE 2027 Santa Cruz de Tenerife"
    ],
    "updated": [],
-   "removed": [],
+   "removed": [
+    "DEKA TENERIFE 2027 Santa Cruz de Tenerife"
+   ],
    "skipped": []
   }
  },
