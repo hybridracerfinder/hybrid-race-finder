@@ -10,11 +10,11 @@
     },
     "count": 196,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-10",
+    "updated_at": "2026-12-11",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "races": 72
       },
       "athx": {
@@ -22,7 +22,7 @@
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-10",
+        "checked_on": "2026-12-11",
         "races": 22
       }
     }
@@ -950,7 +950,7 @@
       "end": "2027-04-04",
       "date_confirmed": true,
       "status": "announced",
-      "listing_cta": "find_out_more",
+      "listing_cta": "buy_tickets",
       "url": "https://hyrox.com/event/hyrox-rotterdam/",
       "lat": 51.9244,
       "lng": 4.4777,

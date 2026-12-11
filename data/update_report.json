@@ -1,14 +1,12 @@
 {
- "date": "2026-12-10",
+ "date": "2026-12-11",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 72,
    "added": [],
    "updated": [
-    "Muscleblaze Hyrox Noida",
-    "HYROX Buenos Aires",
-    "HYROX Minneapolis"
+    "Decathlon HYROX Rotterdam"
    ],
    "removed": [],
    "skipped": []
@@ -20,13 +18,9 @@
   "deka": {
    "ok": true,
    "found": 22,
-   "added": [
-    "DEKA TENERIFE 2027 Santa Cruz de Tenerife"
-   ],
+   "added": [],
    "updated": [],
-   "removed": [
-    "DEKA TENERIFE 2027 Santa Cruz de Tenerife"
-   ],
+   "removed": [],
    "skipped": []
   }
  },
