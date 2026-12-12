@@ -10,11 +10,11 @@
     },
     "count": 196,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-11",
+    "updated_at": "2026-12-12",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-11",
+        "checked_on": "2026-12-12",
         "races": 72
       },
       "athx": {
@@ -22,7 +22,7 @@
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-11",
+        "checked_on": "2026-12-12",
         "races": 22
       }
     }
@@ -616,7 +616,7 @@
       "brand": "hyrox",
       "continent": "north-america",
       "type": "adults",
-      "start": "2027-02-18",
+      "start": "2027-02-17",
       "end": "2027-02-21",
       "date_confirmed": true,
       "status": "announced",
