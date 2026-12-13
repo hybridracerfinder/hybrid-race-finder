@@ -8,48 +8,26 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 196,
+    "count": 195,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-12",
+    "updated_at": "2026-12-13",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-12",
-        "races": 72
+        "checked_on": "2026-12-13",
+        "races": 71
       },
       "athx": {
         "checked_on": "2026-12-03",
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-12",
+        "checked_on": "2026-12-13",
         "races": 22
       }
     }
   },
   "races": [
-    {
-      "id": "hyrox-melbourne",
-      "name": "BYD HYROX Melbourne",
-      "city": {
-        "fr": "Melbourne",
-        "en": "Melbourne",
-        "de": "Melbourne"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-melbourne/",
-      "lat": -37.8136,
-      "lng": 144.9631,
-      "cc": "AU",
-      "venue": "Melbourne Convention and Exhibition Centre - 1 Convention Centre Pl, South Wharf VIC 3006, Australia"
-    },
     {
       "id": "hyrox-nashville",
       "name": "HYROX Nashville",

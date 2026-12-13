@@ -1,14 +1,14 @@
 {
- "date": "2026-12-12",
+ "date": "2026-12-13",
  "brands": {
   "hyrox": {
    "ok": true,
-   "found": 72,
+   "found": 71,
    "added": [],
-   "updated": [
-    "HYROX Cancun"
+   "updated": [],
+   "removed": [
+    "BYD HYROX Melbourne"
    ],
-   "removed": [],
    "skipped": []
   },
   "athx": {
