@@ -8,114 +8,26 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 195,
+    "count": 194,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-13",
+    "updated_at": "2026-12-14",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-13",
-        "races": 71
+        "checked_on": "2026-12-14",
+        "races": 67
       },
       "athx": {
         "checked_on": "2026-12-03",
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-13",
-        "races": 22
+        "checked_on": "2026-12-14",
+        "races": 21
       }
     }
   },
   "races": [
-    {
-      "id": "hyrox-nashville",
-      "name": "HYROX Nashville",
-      "city": {
-        "fr": "Nashville",
-        "en": "Nashville",
-        "de": "Nashville"
-      },
-      "brand": "hyrox",
-      "continent": "north-america",
-      "type": "adults",
-      "start": "2026-12-09",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-nashville/",
-      "lat": 36.1627,
-      "lng": -86.7816,
-      "cc": "US",
-      "venue": "201 Rep. John Lewis Way S, Nashville, TN 37203"
-    },
-    {
-      "id": "intersport-hyrox-stockholm-arena",
-      "name": "INTERSPORT HYROX Stockholm",
-      "city": {
-        "fr": "Stockholm",
-        "en": "Stockholm",
-        "de": "Stockholm"
-      },
-      "brand": "hyrox",
-      "continent": "europe",
-      "type": "adults",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/intersport-hyrox-stockholm-arena/",
-      "lat": 59.3293,
-      "lng": 18.0686,
-      "cc": "SE",
-      "venue": "Strawberry Arena, Råsta Strandväg 1,  169 79 Solna, Sweden."
-    },
-    {
-      "id": "fitness-first-hyrox-frankfurt",
-      "name": "Fitness First HYROX Frankfurt",
-      "city": {
-        "fr": "Francfort",
-        "en": "Frankfurt",
-        "de": "Frankfurt"
-      },
-      "brand": "hyrox",
-      "continent": "europe",
-      "type": "adults",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/fitness-first-hyrox-frankfurt/",
-      "lat": 50.1109,
-      "lng": 8.6821,
-      "cc": "DE",
-      "venue": "Messe Frankfurt (Hall 3.1), Ludwig-Erhard-Anlage 1, 60327 Frankfurt, Germany"
-    },
-    {
-      "id": "hyrox-kuala-lumpur",
-      "name": "AirAsia HYROX Kuala Lumpur",
-      "city": {
-        "fr": "Kuala Lumpur",
-        "en": "Kuala Lumpur",
-        "de": "Kuala Lumpur"
-      },
-      "brand": "hyrox",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "buy_tickets",
-      "url": "https://hyrox.com/event/hyrox-kuala-lumpur/",
-      "lat": 3.139,
-      "lng": 101.6869,
-      "cc": "MY",
-      "venue": "Malaysia International Trade and Exhibition Centre - Kompleks MITEC, 8, Jalan Dutamas 2, Kompleks Kerajaan, 50480 Kuala"
-    },
     {
       "id": "hyrox-paris-s26-27",
       "name": "FITNESS PARK HYROX PARIS",
@@ -2117,31 +2029,6 @@
       "lat": 53.4084,
       "lng": -2.9916,
       "cc": "GB"
-    },
-    {
-      "id": "deka-wc-2026",
-      "name": "DEKA World Championship Fort Worth",
-      "city": {
-        "fr": "Fort Worth",
-        "en": "Fort Worth",
-        "de": "Fort Worth"
-      },
-      "brand": "deka",
-      "continent": "north-america",
-      "type": "adults",
-      "start": "2026-12-10",
-      "end": "2026-12-13",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "find_out_more",
-      "url": "https://www.spartan.com/en/races/deka-wc",
-      "lat": 32.7555,
-      "lng": -97.3308,
-      "venue": "Fort Worth Convention Center",
-      "tags": [
-        "championnat-du-monde"
-      ],
-      "cc": "US"
     },
     {
       "id": "deka-new-york-2027",
@@ -4833,6 +4720,122 @@
       "url": "https://hyrox.com/find-my-race/",
       "lat": 18.2528,
       "lng": 109.5119,
+      "expected_month": "2027-12"
+    },
+    {
+      "id": "expected-hyrox-us-nashville",
+      "name": "HYROX Nashville",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Nashville",
+        "en": "Nashville",
+        "de": "Nashville"
+      },
+      "cc": "US",
+      "continent": "north-america",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        12
+      ],
+      "last_edition": {
+        "start": "2026-12-09",
+        "end": "2026-12-13",
+        "venue": "201 Rep. John Lewis Way S, Nashville, TN 37203"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 36.1627,
+      "lng": -86.7816,
+      "expected_month": "2027-12"
+    },
+    {
+      "id": "expected-hyrox-se-stockholm",
+      "name": "HYROX Stockholm",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Stockholm",
+        "en": "Stockholm",
+        "de": "Stockholm"
+      },
+      "cc": "SE",
+      "continent": "europe",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        12
+      ],
+      "last_edition": {
+        "start": "2026-12-10",
+        "end": "2026-12-13",
+        "venue": "Strawberry Arena, Råsta Strandväg 1,  169 79 Solna, Sweden."
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 59.3293,
+      "lng": 18.0686,
+      "expected_month": "2027-12"
+    },
+    {
+      "id": "expected-hyrox-de-frankfurt",
+      "name": "HYROX Francfort",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Francfort",
+        "en": "Frankfurt",
+        "de": "Frankfurt"
+      },
+      "cc": "DE",
+      "continent": "europe",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        12
+      ],
+      "last_edition": {
+        "start": "2026-12-10",
+        "end": "2026-12-13",
+        "venue": "Messe Frankfurt (Hall 3.1), Ludwig-Erhard-Anlage 1, 60327 Frankfurt, Germany"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 50.1109,
+      "lng": 8.6821,
+      "expected_month": "2027-12"
+    },
+    {
+      "id": "expected-hyrox-my-kuala-lumpur",
+      "name": "HYROX Kuala Lumpur",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Kuala Lumpur",
+        "en": "Kuala Lumpur",
+        "de": "Kuala Lumpur"
+      },
+      "cc": "MY",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": null,
+      "end": null,
+      "date_confirmed": false,
+      "status": "expected",
+      "usual_months": [
+        12
+      ],
+      "last_edition": {
+        "start": "2026-12-10",
+        "end": "2026-12-13",
+        "venue": "Malaysia International Trade and Exhibition Centre - Kompleks MITEC, 8, Jalan Dutamas 2, Kompleks Kerajaan, 50480 Kuala"
+      },
+      "url": "https://hyrox.com/find-my-race/",
+      "lat": 3.139,
+      "lng": 101.6869,
       "expected_month": "2027-12"
     }
   ]

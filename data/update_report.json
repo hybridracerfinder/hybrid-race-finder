@@ -1,14 +1,12 @@
 {
- "date": "2026-12-13",
+ "date": "2026-12-14",
  "brands": {
   "hyrox": {
    "ok": true,
-   "found": 71,
+   "found": 67,
    "added": [],
    "updated": [],
-   "removed": [
-    "BYD HYROX Melbourne"
-   ],
+   "removed": [],
    "skipped": []
   },
   "athx": {
@@ -17,7 +15,7 @@
   },
   "deka": {
    "ok": true,
-   "found": 22,
+   "found": 21,
    "added": [],
    "updated": [],
    "removed": [],
@@ -28,5 +26,11 @@
   "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
  ],
  "warnings": [],
- "reconcile": []
+ "reconcile": [
+  "finished, now 'not announced': HYROX Nashville",
+  "finished, now 'not announced': INTERSPORT HYROX Stockholm",
+  "finished, now 'not announced': Fitness First HYROX Frankfurt",
+  "finished, now 'not announced': AirAsia HYROX Kuala Lumpur",
+  "finished, removed: DEKA World Championship Fort Worth"
+ ]
 }
