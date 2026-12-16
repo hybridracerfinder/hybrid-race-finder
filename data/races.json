@@ -8,21 +8,21 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 194,
+    "count": 196,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-14",
+    "updated_at": "2026-12-16",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-14",
-        "races": 67
+        "checked_on": "2026-12-16",
+        "races": 69
       },
       "athx": {
         "checked_on": "2026-12-03",
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-14",
+        "checked_on": "2026-12-16",
         "races": 21
       }
     }
@@ -2702,6 +2702,50 @@
       "url": "https://es.spartan.com/en/races/deka-tenerife",
       "lat": 28.4672,
       "lng": -16.2508
+    },
+    {
+      "id": "hyrox-shanghai",
+      "name": "ZhongAn HYROX Shanghai",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Shanghaï",
+        "en": "Shanghai",
+        "de": "Shanghai"
+      },
+      "cc": "CN",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": "2027-02-26",
+      "end": "2027-02-28",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://hyrox.com/event/hyrox-shanghai/",
+      "lat": 31.2313,
+      "lng": 121.47,
+      "venue": "No. 1099 Guozhan Road, Pudong New Area, Shanghai, China"
+    },
+    {
+      "id": "bbva-hyrox-leon",
+      "name": "BBVA HYROX LEON",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Leon County",
+        "en": "Leon County",
+        "de": "Leon County"
+      },
+      "cc": "US",
+      "continent": "north-america",
+      "type": "adults",
+      "start": "2027-05-22",
+      "end": "2027-05-23",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://hyrox.com/event/bbva-hyrox-leon/",
+      "lat": 31.2715,
+      "lng": -95.9953,
+      "venue": "Blvd. Adolfo López Mateos esquina Boulevard Francisco Villa s/n, Oriental, 37510 León de los Aldama, Gto."
     },
     {
       "id": "expected-st-gallen",

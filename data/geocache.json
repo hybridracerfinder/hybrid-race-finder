@@ -114,5 +114,27 @@
   "lat": 43.0701,
   "lng": -74.7955,
   "continent": "north-america"
+ },
+ "Shanghai|": {
+  "city": {
+   "fr": "Shanghaï",
+   "en": "Shanghai",
+   "de": "Shanghai"
+  },
+  "cc": "CN",
+  "lat": 31.2313,
+  "lng": 121.47,
+  "continent": "asia-pacific"
+ },
+ "Leon|": {
+  "city": {
+   "fr": "Leon County",
+   "en": "Leon County",
+   "de": "Leon County"
+  },
+  "cc": "US",
+  "lat": 31.2715,
+  "lng": -95.9953,
+  "continent": "north-america"
  }
 }
