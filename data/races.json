@@ -8,21 +8,21 @@
       "athx": "https://athxgames.com/events",
       "deka": "https://www.spartan.com/en/deka"
     },
-    "count": 196,
+    "count": 197,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-17",
+    "updated_at": "2026-12-18",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-17",
-        "races": 69
+        "checked_on": "2026-12-18",
+        "races": 72
       },
       "athx": {
         "checked_on": "2026-12-03",
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-17",
+        "checked_on": "2026-12-18",
         "races": 21
       }
     }
@@ -704,7 +704,7 @@
       "brand": "hyrox",
       "continent": "south-america",
       "type": "adults",
-      "start": "2027-03-20",
+      "start": "2027-03-19",
       "end": "2027-03-21",
       "date_confirmed": true,
       "status": "announced",
@@ -2167,7 +2167,7 @@
     },
     {
       "id": "deka-east-midlands-2027",
-      "name": "DEKA FIT East Midlands Derby",
+      "name": "East Midlands DEKA FIT Derby",
       "city": {
         "fr": "Derby",
         "en": "Derby",
@@ -2540,7 +2540,7 @@
       "continent": "south-america",
       "type": "adults",
       "start": "2027-03-06",
-      "end": "2027-03-06",
+      "end": "2027-03-07",
       "date_confirmed": true,
       "status": "announced",
       "listing_cta": "find_out_more",
@@ -2746,6 +2746,72 @@
       "lat": 31.2715,
       "lng": -95.9953,
       "venue": "Blvd. Adolfo López Mateos esquina Boulevard Francisco Villa s/n, Oriental, 37510 León de los Aldama, Gto."
+    },
+    {
+      "id": "hyrox-singapore-2",
+      "name": "AIA HYROX SINGAPORE",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Singapour",
+        "en": "Singapore",
+        "de": "Singapur"
+      },
+      "cc": "SG",
+      "continent": "asia-pacific",
+      "type": "adults",
+      "start": "2027-05-14",
+      "end": "2027-05-16",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://hyrox.com/event/hyrox-singapore-2/",
+      "lat": 1.3521,
+      "lng": 103.8198,
+      "venue": "Singapore National Stadium, 1 Stadium Dr, Singapore 397629"
+    },
+    {
+      "id": "gillette-hyrox-berlin",
+      "name": "Gillette HYROX Berlin",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Berlin",
+        "en": "Berlin",
+        "de": "Berlin"
+      },
+      "cc": "DE",
+      "continent": "europe",
+      "type": "adults",
+      "start": "2027-05-21",
+      "end": "2027-05-30",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://hyrox.com/event/gillette-hyrox-berlin/",
+      "lat": 52.473,
+      "lng": 13.403,
+      "venue": "Berlin - Tempelhof Airport, Platz der Luftbrücke 5, 12101 Berlin, Germany"
+    },
+    {
+      "id": "hyrox-youngstars-berlin",
+      "name": "HYROX Youngstars Berlin",
+      "brand": "hyrox",
+      "city": {
+        "fr": "Berlin",
+        "en": "Berlin",
+        "de": "Berlin"
+      },
+      "cc": "DE",
+      "continent": "europe",
+      "type": "youngstars",
+      "start": "2027-05-29",
+      "end": "2027-05-29",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://hyrox.com/event/hyrox-youngstars-berlin/",
+      "lat": 52.473,
+      "lng": 13.403,
+      "venue": "Berlin - Tempelhof Airport, Platz der Luftbrücke 5, 12101 Berlin, Germany"
     },
     {
       "id": "expected-st-gallen",
@@ -3078,35 +3144,6 @@
       "lat": 19.0414,
       "lng": -98.2063,
       "cc": "MX"
-    },
-    {
-      "id": "expected-berlin",
-      "name": "HYROX Berlin",
-      "city": {
-        "fr": "Berlin",
-        "en": "Berlin",
-        "de": "Berlin"
-      },
-      "brand": "hyrox",
-      "continent": "europe",
-      "type": "adults",
-      "start": null,
-      "end": null,
-      "date_confirmed": false,
-      "status": "expected",
-      "expected_month": "2027-05",
-      "usual_months": [
-        5
-      ],
-      "last_edition": {
-        "start": "2026-05-22",
-        "end": "2026-05-31",
-        "venue": "Airport Berlin Tempelhof"
-      },
-      "url": "https://hyrox.com/find-my-race/",
-      "lat": 52.473,
-      "lng": 13.403,
-      "cc": "DE"
     },
     {
       "id": "expected-jakarta",
@@ -4532,35 +4569,6 @@
       "url": "https://hyrox.com/find-my-race/",
       "lat": 25.2048,
       "lng": 55.2708,
-      "expected_month": "2027-11"
-    },
-    {
-      "id": "expected-hyrox-sg-singapore",
-      "name": "HYROX Singapour",
-      "brand": "hyrox",
-      "city": {
-        "fr": "Singapour",
-        "en": "Singapore",
-        "de": "Singapur"
-      },
-      "cc": "SG",
-      "continent": "asia-pacific",
-      "type": "adults",
-      "start": null,
-      "end": null,
-      "date_confirmed": false,
-      "status": "expected",
-      "usual_months": [
-        11
-      ],
-      "last_edition": {
-        "start": "2026-11-26",
-        "end": "2026-11-29",
-        "venue": "Singapore EXPO - 1 Expo Dr, Singapore 486150"
-      },
-      "url": "https://hyrox.com/find-my-race/",
-      "lat": 1.3521,
-      "lng": 103.8198,
       "expected_month": "2027-11"
     },
     {
