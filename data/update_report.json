@@ -1,20 +1,8 @@
 {
- "date": "2026-12-18",
+ "date": "2026-12-19",
  "brands": {
   "hyrox": {
-   "ok": true,
-   "found": 72,
-   "added": [
-    "AIA HYROX SINGAPORE",
-    "Gillette HYROX Berlin",
-    "HYROX Youngstars Berlin"
-   ],
-   "updated": [
-    "HYROX Santiago",
-    "HYROX Buenos Aires"
-   ],
-   "removed": [],
-   "skipped": []
+   "ok": false
   },
   "athx": {
    "ok": false,
@@ -24,19 +12,15 @@
    "ok": true,
    "found": 21,
    "added": [],
-   "updated": [
-    "East Midlands DEKA FIT Derby"
-   ],
+   "updated": [],
    "removed": [],
    "skipped": []
   }
  },
  "errors": [
+  "HYROX: site unreadable (https://hyrox.com/find-my-race/: HTTP 520); data left unchanged",
   "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
  ],
  "warnings": [],
- "reconcile": [
-  "announced again, removed from 'not announced': HYROX Berlin",
-  "announced again, removed from 'not announced': HYROX Singapour"
- ]
+ "reconcile": []
 }
