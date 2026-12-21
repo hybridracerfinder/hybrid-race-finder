@@ -1,8 +1,15 @@
 {
- "date": "2026-12-20",
+ "date": "2026-12-21",
  "brands": {
   "hyrox": {
-   "ok": false
+   "ok": true,
+   "found": 67,
+   "added": [],
+   "updated": [
+    "BBVA HYROX LEON"
+   ],
+   "removed": [],
+   "skipped": []
   },
   "athx": {
    "ok": false,
@@ -18,9 +25,14 @@
   }
  },
  "errors": [
-  "HYROX: site unreadable (https://hyrox.com/find-my-race/: HTTP 520); data left unchanged",
   "ATHX: only 0 races found instead of about 33 (the site layout has probably changed); data left unchanged"
  ],
  "warnings": [],
- "reconcile": []
+ "reconcile": [
+  "finished, next edition already announced: FITNESS PARK HYROX PARIS",
+  "finished, now 'not announced': HYROX Gent",
+  "finished, now 'not announced': HYROX Vancouver",
+  "finished, next edition already announced: HYROX HELSINKI I",
+  "finished, removed: HYROX Youngstars Paris"
+ ]
 }
