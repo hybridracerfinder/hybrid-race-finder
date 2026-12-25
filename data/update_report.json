@@ -1,13 +1,11 @@
 {
- "date": "2026-12-24",
+ "date": "2026-12-25",
  "brands": {
   "hyrox": {
    "ok": true,
    "found": 67,
    "added": [],
-   "updated": [
-    "AIA HYROX Youngstars Hong Kong"
-   ],
+   "updated": [],
    "removed": [],
    "skipped": []
   },
