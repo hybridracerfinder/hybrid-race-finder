@@ -10,11 +10,11 @@
     },
     "count": 194,
     "notes": "status=announced : courses officiellement annoncées ; status=expected : villes ayant accueilli une course en 2026 sans édition annoncée. Coordonnées au niveau de la ville. listing_cta = bouton affiché sur la liste officielle (indicatif, à vérifier sur la fiche).",
-    "updated_at": "2026-12-27",
+    "updated_at": "2026-12-28",
     "generator": "update_races",
     "sources": {
       "hyrox": {
-        "checked_on": "2026-12-26",
+        "checked_on": "2026-12-28",
         "races": 67
       },
       "athx": {
@@ -22,7 +22,7 @@
         "races": 33
       },
       "deka": {
-        "checked_on": "2026-12-27",
+        "checked_on": "2026-12-28",
         "races": 21
       }
     }
@@ -2184,27 +2184,6 @@
       "cc": "ES"
     },
     {
-      "id": "deka-vigo-2027",
-      "name": "DEKA VIGO 2027 Vigo",
-      "city": {
-        "fr": "Vigo",
-        "en": "Vigo",
-        "de": "Vigo"
-      },
-      "brand": "deka",
-      "continent": "europe",
-      "type": "adults",
-      "start": "2027-06-26",
-      "end": "2027-06-27",
-      "date_confirmed": true,
-      "status": "announced",
-      "listing_cta": "find_out_more",
-      "url": "https://es.spartan.com/en/races/deka-vigo-2027",
-      "lat": 42.2406,
-      "lng": -8.7207,
-      "cc": "ES"
-    },
-    {
       "id": "deka-madrid-2027",
       "name": "DEKA MADRID 2027 Madrid",
       "city": {
@@ -2702,6 +2681,27 @@
       "lat": 52.473,
       "lng": 13.403,
       "venue": "Berlin - Tempelhof Airport, Platz der Luftbrücke 5, 12101 Berlin, Germany"
+    },
+    {
+      "id": "deka-deka-vigo",
+      "name": "DEKA VIGO 2027 Vigo",
+      "brand": "deka",
+      "city": {
+        "fr": "Vigo",
+        "en": "Vigo",
+        "de": "Vigo"
+      },
+      "cc": "ES",
+      "continent": "europe",
+      "type": "adults",
+      "start": "2027-06-26",
+      "end": "2027-06-27",
+      "date_confirmed": true,
+      "status": "announced",
+      "listing_cta": "find_out_more",
+      "url": "https://es.spartan.com/en/races/deka-vigo",
+      "lat": 42.1986,
+      "lng": -8.728
     },
     {
       "id": "expected-st-gallen",
